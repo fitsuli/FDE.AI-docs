@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="about_app">درباره</string>
-    <string name="about_end_txt" tools:ignore="MissingTranslation">ساخته‌شده با ❤ توسط FeraVolt.</string>
+    <string name="about_end_txt" tools:ignore="MissingTranslation">توسط FeraVolt با ❤ ساخته شده.</string>
     <string name="about_version" translatable="false">FDE.AI v%s</string>
     <string name="acc_warning">ماژول Advanced Charging Controller (ACC) شناسایی شد. ممکن است با قابلیت‌های باتری FDE.AI تداخل داشته باشد.</string>
     <string name="accept">پذیرفتن</string>
@@ -70,7 +70,7 @@
     <string name="battery_wear_x" tools:ignore="MissingTranslation">فرسایش: %1$s</string>
     <string name="burnit">مهار حرارتی</string>
     <string name="burnit_btn">غیرفعال کردن مهار حرارتی</string>
-    <string name="bypassch_desc">هنگام اجرای فرایندهای سنگین، جریان شارژر را برای تطبیق با استفادهٔ دستگاه محدود می‌کند و شارژ و گرمایش باتری را کاهش می‌دهد.</string>
+    <string name="bypassch_desc">هنگام اجرای فرایندهای سنگین، جریان شارژر را برای تطبیق با استفادهٔ دستگاه محدود می‌کند و سرعت شارژ باتری را کم و گرمایش آن را کاهش می‌دهد.</string>
     <string name="bypassch_title">عبور از شارژ</string>
     <string name="cancel">لغو</string>
     <string name="changelog">تغییرات</string>
@@ -179,7 +179,6 @@
     <string name="greenbattery_title">باتری</string>
     <string name="hour">ساعت</string>
     <string name="hwinfo">دستگاه</string>
-    <string name="inactive" translatable="false">ناموجود</string>
     <string name="join_forum">XDA</string>
     <string name="join_telegram" translatable="false">Telegram</string>
     <string name="just_check">بررسی</string>
