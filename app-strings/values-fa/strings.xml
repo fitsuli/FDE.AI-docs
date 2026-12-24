@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="about_app">درباره</string>
+    <string name="about_end_txt" tools:ignore="MissingTranslation">توسط FeraVolt با ❤ ساخته شده.</string>
+    <string name="about_version" translatable="false">FDE.AI v%s</string>
+    <string name="acc_warning">ماژول Advanced Charging Controller (ACC) شناسایی شد. ممکن است با قابلیت‌های باتری FDE.AI تداخل داشته باشد.</string>
+    <string name="accept">پذیرفتن</string>
+    <string name="action_app_settings">تنظیمات</string>
+    <string name="action_disable">غیرفعال کردن</string>
+    <string name="action_enable">فعال کردن</string>
+    <string name="action_force_stop">توقف اجباری</string>
+    <string name="action_launch">اجرا</string>
+    <string name="adaptive">خودکار</string>
+    <string name="ai_auto_mode">تعادل بین عملکرد و صرفه‌جویی در انرژی بر اساس استفادهٔ دستگاه. تنظیم خودکار فرکانس‌ها صرفه‌جویی بیشتری فراهم می‌کند.</string>
+    <string name="ai_is_disabled">AI غیرفعال است</string>
+    <string name="ai_lifetime">مدت فعالیت AI</string>
+    <string name="ai_log">گزارش AI</string>
+    <string name="ai_mode">AI</string>
+    <string name="ai_mode_auto">خودکار</string>
+    <string name="ai_modes">حالت‌های AI</string>
+    <string name="ai_modes_desc">AI در پس‌زمینه اجرا می‌شود، استفاده را یاد می‌گیرد و بهینه‌سازی‌های سیستم را اعمال می‌کند.</string>
+    <string name="ai_off_detail">وقتی AI غیرفعال است، FDE به‌عنوان یک بهینه‌ساز یک‌باره عمل می‌کند و در زمان واقعی بهینه‌سازی نمی‌کند.</string>
+    <string name="ai_perf_mode">بهینه‌سازی برای عملکرد. توربوهای CPU/GPU را مکرراً فعال می‌کند.</string>
+    <string name="ai_psave_mode">بهینه‌سازی برای صرفه‌جویی در انرژی. توربوهای CPU/GPU فعال نمی‌شوند.</string>
+    <string name="ai_state_busy">در حال پردازش</string>
+    <string name="ai_state_disabled">غیرفعال</string>
+    <string name="ai_state_ready">در حال کار</string>
+    <string name="ai_state_sleeping">خواب…</string>
+    <string name="aiinfo">اطلاعات AI</string>
+    <string name="aiinfo_link" translatable="false">https://github.com/feravolt/FDE.AI-docs/blob/master/coreinfo.md</string>
+    <string name="already_premium">از قبل نسخهٔ پریمیوم دارید؟</string>
+    <string name="already_premium_txt">اگر از قبل بستهٔ پریمیوم را خریده‌اید اما FDE.AI آن را تشخیص نمی‌دهد، این مراحل را دنبال کنید:\n\n
+        ۱. مطمئن شوید نسخهٔ اصل برنامهٔ FDE.AI را از منابع رسمی دانلود کرده‌اید و هش MD5 را بررسی کنید.\n
+        ۲. اطمینان حاصل کنید که ROM شما جعل امضا یا غیرفعال بودن بررسی امضا را فعال نکرده است.\n
+        ۳. هر دو بستهٔ FDE.AI Premium و برنامهٔ FDE.AI را حذف نصب کنید.\n
+        ۴. دادهٔ برنامهٔ Google Play Store را پاک کنید.\n
+        ۵. دستگاه خود را راه‌اندازی مجدد کنید.\n
+        ۶. برنامهٔ FDE.AI و بستهٔ پریمیوم را دوباره نصب کنید.\n\n
+        اگر مشکل ادامه داشت، در Telegram با توسعه‌دهنده تماس بگیرید.</string>
+    <string name="app_icon">آیکون برنامه</string>
+    <string name="app_management_title">مدیریت برنامه‌ها</string>
+    <string name="app_name" translatable="false" tools:ignore="MissingTranslation">FDE.AI</string>
+    <string name="app_theme">پوسته</string>
+    <string name="app_update_notification_title">به‌روزرسانی FDE.AI</string>
+    <string name="apply">اعمال</string>
+    <string name="arrow_down">فلش پایین</string>
+    <string name="arrow_left">فلش چپ</string>
+    <string name="arrow_right">فلش راست</string>
+    <string name="arrow_up">فلش بالا</string>
+    <string name="attempt_root">در انتظار دسترسی root…</string>
+    <string name="auto_art_opt">بهینه‌سازی خودکار ART</string>
+    <string name="auto_data_save">صرفه‌جویی در داده</string>
+    <string name="auto_data_save_desc">فعال‌سازی خودکار صرفه‌جویی در داده هنگام خاموش بودن صفحه.</string>
+    <string name="auto_psave">حالت صرفه‌جویی در انرژی</string>
+    <string name="auto_psave_desc">فعال‌سازی خودکار حالت صرفه‌جویی در انرژی هنگام خاموش بودن صفحه.</string>
+    <string name="autodatasave_mode">صرفه‌جویی خودکار در داده</string>
+    <string name="autopowersave_mode">صرفه‌جویی خودکار در انرژی</string>
+    <string name="autostart">راه‌اندازی خودکار</string>
+    <string name="autostart_delay_hint">تأخیر: %1$d ثانیه</string>
+    <string name="autostart_overlay">شروع لایهٔ رویی آمار</string>
+    <string name="badge_disabled">غیرفعال</string>
+    <string name="badge_profile">نمایه</string>
+    <string name="batt_capacity">ظرفیت</string>
+    <string name="batt_resistance">مقاومت داخلی</string>
+    <string name="battery_health_sub">سطح توقف شارژ را تعیین کنید:</string>
+    <string name="battery_health_toggle">محدود کردن حداکثر سطح شارژ</string>
+    <string name="battery_status">وضعیت باتری</string>
+    <string name="battery_temperature_x" tools:ignore="MissingTranslation">دما: %1$s</string>
+    <string name="battery_voltage_x" tools:ignore="MissingTranslation">ولتاژ: %1$s</string>
+    <string name="battery_wear_x" tools:ignore="MissingTranslation">فرسایش: %1$s</string>
+    <string name="burnit">مهار حرارتی</string>
+    <string name="burnit_btn">غیرفعال کردن مهار حرارتی</string>
+    <string name="bypassch_desc">هنگام اجرای فرایندهای سنگین، جریان شارژر را برای تطبیق با استفادهٔ دستگاه محدود می‌کند و سرعت شارژ باتری را کم و گرمایش آن را کاهش می‌دهد.</string>
+    <string name="bypassch_title">عبور از شارژ</string>
+    <string name="cancel">لغو</string>
+    <string name="changelog">تغییرات</string>
+    <string name="changelog_link" tools:ignore="MissingTranslation">https://github.com/feravolt/FDE.AI-docs/blob/master/changelog.md</string>
+    <string name="charge_time">زمان تا شارژ کامل</string>
+    <string name="charging">در حال شارژ</string>
+    <string name="charging_bypass_enabled">عبور از شارژ فعال شد</string>
+    <string name="charging_cycles">چرخه‌های شارژ:</string>
+    <string name="charging_limit">محدودیت شارژ</string>
+    <string name="charging_limit_enabled">محدودیت شارژ فعال شد</string>
+    <string name="check_for_updates_about">بررسی به‌روزرسانی‌ها هنگام راه‌اندازی</string>
+    <string name="clean_cache">پاک کردن حافظهٔ پنهان</string>
+    <string name="clean_cache_done_snack">حافظهٔ پنهان پاک شد</string>
+    <string name="clean_cache_running_snack">در حال پاک کردن حافظهٔ پنهان…</string>
+    <string name="clean_ram">پاک کردن RAM</string>
+    <string name="clean_ram_done_snack">RAM پاک شد</string>
+    <string name="clean_ram_running_snack">در حال پاک کردن RAM…</string>
+    <string name="cleaning_desc">پاک کردن RAM با بستن برنامه‌های پس‌زمینه و آزادسازی فضا با حذف فایل‌های حافظهٔ پنهان.</string>
+    <string name="cleaning_title">پاک‌سازی</string>
+    <string name="clear_selection">پاک کردن انتخاب</string>
+    <string name="close">بستن</string>
+    <string name="collapse_profiles">جمع کردن نمایه‌های برنامه</string>
+    <string name="common_cached" tools:ignore="MissingTranslation">ذخیره‌شده در حافظهٔ پنهان</string>
+    <string name="common_settings">تنظیمات</string>
+    <string name="common_swap">Swap</string>
+    <string name="common_wear" tools:ignore="MissingTranslation">فرسایش</string>
+    <string name="common_x_total" tools:ignore="MissingTranslation">مجموع %1$s</string>
+    <string name="common_x_used" tools:ignore="MissingTranslation">%1$s استفاده‌شده</string>
+    <string name="completed">تکمیل شد</string>
+    <string name="core_tweaks_enable">تنظیمات اصلی</string>
+    <string name="core_tweaks_enable_desc">فعال کردن تنظیمات اصلی FDE. توصیه می‌شود روشن بماند.</string>
+    <string name="cpu_bandwidth_tune">تنظیم پهنای باند CPU</string>
+    <string name="cpu_input_boost_tune">تقویت ورودی CPU</string>
+    <string name="cpu_top_descr">لایهٔ رویی با ۵ پردازش پرمصرف CPU</string>
+    <string name="cpu_top_header">آمار پردازش‌ها</string>
+    <string name="cpu_turbo_support">پشتیبانی CPU Turbo</string>
+    <string name="cpu_turbo_trigger_count">تعداد فعال‌سازی CPU Turbo</string>
+    <string name="dark_theme">تیره</string>
+    <plurals name="debloat_apply_confirm_text">
+        <item quantity="one">تغییرات روی %1$d برنامه اعمال شود؟</item>
+        <item quantity="other">تغییرات روی %1$d برنامه اعمال شود؟</item>
+    </plurals>
+    <string name="debloat_descr">در اینجا می‌توانید برنامه‌های اضافی را که bloatware محسوب می‌شوند غیرفعال کنید تا دستگاه شما سریع‌تر شود. در زیر فهرست برنامه‌هایی است که توسط Universal Debloater Alliance برای حذف توصیه شده‌اند.</string>
+    <string name="debloat_no_apps">هیچ برنامهٔ bloatware (ناخواسته‌ای) وجود ندارد.</string>
+    <string name="debloat_processing_progress">در حال پردازش: %1$d/%2$d</string>
+    <string name="debloat_title">غیرفعال کردن bloatware</string>
+    <string name="debloat_uninstall">حذف نصب</string>
+    <string name="debug_mode">اشکال‌زدایی</string>
+    <string name="description">توضیحات</string>
+    <string name="disable_logs">غیرفعال کردن گزارش‌ها</string>
+    <string name="disable_logs_desc">انتخاب کنید تا همهٔ گزارش‌ها و آمار (به‌جز «logcat») غیرفعال شوند و اندازهٔ بافر logcat به ۱۲۸ کیلوبایت کاهش یابد.</string>
+    <string name="dontkillmyapp_text">شما از حالت Shizuku استفاده می‌کنید. برای اینکه برنامه به‌خوبی کار کند، لطفاً توقف خودکار را برای Shizuku و FDE.AI غیرفعال کنید. آیا می‌خواهید ببینید چطور؟</string>
+    <string name="downscale_btn">کاهش تطبیقی وضوح</string>
+    <string name="downscale_desc">وضوح صفحه را برای تقویت عملکرد GPU و صرفه‌جویی در باتری کاهش می‌دهد، با افت جزئی کیفیت تصویر. در ROMهای سفارشی (MIUI، EMUI و غیره) توصیه نمی‌شود به کمتر از نصف عرض صفحه بروید تا از کرش رابط کاربری جلوگیری شود.</string>
+    <string name="downscale_notification" tools:ignore="PluralsCandidate">برای تأیید وضوح جدید، روی «باشه» ضربه بزنید، در غیر این صورت ظرف %1$d ثانیه بازنشانی می‌شود.</string>
+    <string name="downscale_preset_balanced">وضوح پایین</string>
+    <string name="downscale_preset_crop">برش 16:9</string>
+    <string name="downscale_preset_high">وضوح بالا</string>
+    <string name="downscale_preset_max">حداکثر وضوح</string>
+    <string name="downscale_warning">اگر مشکلی پیش آمد، دستگاه را راه‌اندازی مجدد نکنید. به‌جای آن، به ADB Shell متصل شوید و این دستور را برای بازنشانی دستی وارد کنید: adb shell 'wm size reset;wm density reset'.</string>
+    <string name="doze_description">FDE.AI می‌تواند حالت Doze را سریع‌تر، به‌محض خاموش شدن صفحه فعال کند. اگر مشکلی پیش آمد، برنامه‌ها را با دکمهٔ زیر در فهرست مجاز قرار دهید.</string>
+    <string name="doze_mode">اجبار به حالت Doze</string>
+    <string name="doze_sub_description">به‌محض خاموش شدن صفحه، وارد حالت Doze شوید.</string>
+    <string name="doze_system_desc">حالت Doze با به تعویق انداختن فعالیت پس‌زمینهٔ CPU و شبکه هنگام بی‌کاری دستگاه، مصرف باتری را کاهش می‌دهد.</string>
+    <string name="doze_whitelist">فهرست مجاز Doze</string>
+    <string name="dynamic_read_ahead">پیش‌خوانی پویا</string>
+    <string name="emergency_cooldown">خنک‌سازی اضطراری</string>
+    <string name="emergency_cooldown_btn">خنک‌سازی</string>
+    <string name="emergency_cooldown_desc">هنگام فعال شدن، مهار حرارتی را دوباره فعال می‌کند، حالت هواپیما و حالت صرفه‌جویی در انرژی را روشن می‌کند، برنامه‌های پس‌زمینه را می‌کشد، شارژ را غیرفعال می‌کند و AI را برای ۱۰۰ ثانیه به حالت صرفه‌جویی در انرژی می‌برد، سپس همه چیز به حالت قبل برمی‌گردد.</string>
+    <string name="en" translatable="false">English</string>
+    <string name="enable_ai">فعال کردن AI</string>
+    <string name="eula" tools:ignore="MissingTranslation">EULA</string>
+    <string name="exit_confirmation_text">بدون ذخیرهٔ تغییرات خارج شوید؟</string>
+    <string name="exit_confirmation_title">خروج؟</string>
+    <string name="expand_profiles">باز کردن نمایه‌های برنامه</string>
+    <string name="extraopt_btn">بهینه‌سازی اضافی</string>
+    <string name="extraopt_desc">بهینه‌سازی سیستم با کامپایل مجدد حافظهٔ پنهان ART برای عملکرد (حافظهٔ داخلی بیشتری مصرف می‌کند) و پیرایش سیستم فایل برای بهبود عملکرد حافظه.</string>
+    <string name="extraopt_do_btn">شروع</string>
+    <string name="extraopt_only_when_charging_desc">اگر دستگاه به برق وصل نیست، اجرای زمان‌بندی‌شده را رد کن</string>
+    <string name="extraopt_only_when_charging_title">فقط هنگام شارژ اجرا شود</string>
+    <string name="extraopt_reset_btn">بازنشانی بهینه‌سازی</string>
+    <string name="extraopt_schedule_title">زمان‌بندی برای اجرای روزانه</string>
+    <string name="extraopt_scheduled_subtitle">اجرای بعدی در %1$s:%2$s</string>
+    <string name="extraopt_warning">این یک بهینه‌سازی systemless نیست. ممکن است در برخی ROMهای سفارشی سیستم را خراب کند (نیازمند پاک کردن حافظهٔ پنهان ART در ریکاوری). قبل از استفاده از داده‌های خود پشتیبان بگیرید.</string>
+    <string name="faq" translatable="false">FAQ</string>
+    <string name="fde_is_active">AI فعال است</string>
+    <string name="fde_is_inactive">AI غیرفعال است</string>
+    <string name="fde_on_reset_toast">همهٔ داده‌های FDE.AI بازنشانی می‌شوند. برنامه بسته خواهد شد.</string>
+    <string name="filter_all_apps">همه</string>
+    <string name="filter_apps">فیلتر برنامه‌ها</string>
+    <string name="filter_system_apps">سیستم</string>
+    <string name="filter_user_apps">کاربر</string>
+    <string name="finstall">در حال نصب FDE.AI…</string>
+    <string name="force_doze_enabled">اجبار به Doze فعال شد</string>
+    <string name="force_doze_trigger_count">تعداد فعال‌سازی اجبار به Doze</string>
+    <string name="forum" tools:ignore="MissingTranslation,TypographyDashes">https://xdaforums.com/t/app-6-0-root-fde-ai-v23-08-3-powerful-aio-android-devices-optimizer-12-08-2023.4055657/</string>
+    <string name="fps_checkbox">پایش سخت‌افزار و FPS</string>
+    <string name="fps_meter_desc">آمار لحظه‌ای FPS، CPU، GPU، RAM و مصرف انرژی.</string>
+    <string name="fs_cache_tune">تنظیم حافظهٔ پنهان FS</string>
+    <string name="get_premium">دریافت FDE.AI Premium</string>
+    <string name="go_back">بازگشت</string>
+    <string name="gpu_turbo_support">پشتیبانی GPU Turbo</string>
+    <string name="gpu_turbo_trigger_count">تعداد فعال‌سازی GPU Turbo</string>
+    <string name="grantit">ممکن است لازم باشد به‌صورت دستی مجوز راه‌اندازی خودکار را در مدیر مجوز سیستم‌عامل خود بدهید تا به FDE.AI اجازه دهید پس از بوت شروع شود.</string>
+    <string name="greenbattery_desc">با محدود کردن حداکثر سطح شارژ، عمر باتری را افزایش دهید. شارژ را در آستانهٔ تعیین‌شده متوقف می‌کند و ۶ درصد پایین‌تر از آن دوباره شروع می‌کند.</string>
+    <string name="greenbattery_title">باتری</string>
+    <string name="hour">ساعت</string>
+    <string name="hwinfo">دستگاه</string>
+    <string name="join_forum">XDA</string>
+    <string name="join_telegram" translatable="false">Telegram</string>
+    <string name="just_check">بررسی</string>
+    <string name="just_ram">RAM</string>
+    <string name="just_storage">فضای ذخیره‌سازی</string>
+    <string name="kernel_block">کرنل فعلی %1$s مانع نصب پریمیوم است. لطفاً نصب کرنل دیگری را در نظر بگیرید.</string>
+    <string name="kernel_entropy_tune">تنظیم آنتروپی کرنل</string>
+    <string name="kernel_sched_boost">تقویت زمان‌بند کرنل</string>
+    <string name="kernel_tuning_state">تنظیم کرنل</string>
+    <string name="kill_bg_apps">کشتن برنامه‌های پس‌زمینه</string>
+    <string name="killbgapps_desc">کشتن خودکار برنامه‌های پس‌زمینه هنگام خاموش بودن صفحه.</string>
+    <string name="killbgapps_title">کشتن برنامه‌های پس‌زمینه</string>
+    <string name="language_override" translatable="false">بازنویسی زبان</string>
+    <string name="language_upd_error" translatable="false">خطا در تنظیم زبان برنامه</string>
+    <string name="lets_go">اجرا</string>
+    <string name="light_theme">روشن</string>
+    <string name="link_open_error" tools:ignore="MissingTranslation">باز کردن پیوند ممکن نشد</string>
+    <string name="links">پیوندها</string>
+    <string name="log_saved">گزارش در /sdcard/fde.md ذخیره شد</string>
+    <string name="low_power_fps">FPS کم‌مصرف</string>
+    <string name="low_power_fps_short_desc">تعیین FPS هدف — فرکانس‌های CPU/GPU برای حفظ FPS و صرفه‌جویی در انرژی کاهش می‌یابند.</string>
+    <string name="management_actions_header">مدیریت</string>
+    <string name="mem_swap_x" tools:ignore="MissingTranslation">Swap: %1$s</string>
+    <string name="mem_used_x" tools:ignore="MissingTranslation">استفاده‌شده: %1$s</string>
+    <string name="memory_boost_support">تقویت حافظه</string>
+    <string name="menu_dashboard">خانه</string>
+    <string name="migration_error">خطای غیرمنتظره‌ای در مهاجرت داده رخ داد. داده‌ها پاک می‌شوند.</string>
+    <string name="min">دقیقه</string>
+    <string name="monitoring_floating_window">پایش</string>
+    <string name="more_info">اطلاعات بیشتر</string>
+    <string name="multi_core_power_saving_control">صرفه‌جویی در انرژی CPU چندهسته‌ای</string>
+    <string name="noroot">دسترسی ROOT وجود ندارد!</string>
+    <string name="notification_ai_state">اعلان ماندگار</string>
+    <string name="notification_ai_state_desc">نمایش حالت فعلی AI در اعلان</string>
+    <string name="notification_battery_state">اعلان باتری</string>
+    <string name="notification_battery_state_desc">نمایش اطلاعات مختصر باتری در اعلان</string>
+    <string name="notifications_and_feedback">اعلان‌ها و بازخورد</string>
+    <string name="offf">خاموش</string>
+    <string name="older_changelogs" tools:ignore="MissingTranslation">تغییرات قدیمی‌تر</string>
+    <string name="onboarding_eula_message">لطفاً برای ادامه توافق‌نامهٔ ما را بپذیرید</string>
+    <string name="onboarding_eula_summary_1">FDE.AI سیستم شما را با تغییر پارامترهای مختلف سیستم بهینه‌سازی می‌کند</string>
+    <string name="onboarding_eula_summary_2">مطمئن شوید از داده‌های خود پشتیبان دارید</string>
+    <string name="onboarding_eula_summary_3">ما مسئول هیچ خسارتی نیستیم.</string>
+    <string name="onboarding_eula_summary_4">از تنظیمات دیگر همراه با FDE.AI استفاده نکنید.</string>
+    <string name="onboarding_eula_summary_header">خلاصهٔ توافق‌نامه</string>
+    <string name="onboarding_migrate_data">نسخهٔ قبلی شناسایی شد</string>
+    <string name="onboarding_migrate_data_description">داده‌های خود را مهاجرت دهیم؟</string>
+    <string name="onboarding_mode_root" translatable="false">Root</string>
+    <string name="onboarding_mode_shizuku" translatable="false">Shizuku</string>
+    <string name="onboarding_preset_adaptive_summary">اعمال تنظیمات و تنظیم AI برای تطبیق خودکار. حالت پیشنهادی.</string>
+    <string name="onboarding_preset_adaptive_title">تطبیقی</string>
+    <string name="onboarding_preset_off_summary">هیچ تنظیمی اعمال نمی‌شود. فقط ابزارها فوراً در دسترس خواهند بود</string>
+    <string name="onboarding_preset_off_title">هیچ‌کدام</string>
+    <string name="onboarding_preset_performance_summary">اعمال تنظیمات و تنظیم AI برای افزایش عملکرد و پاسخ‌دهی</string>
+    <string name="onboarding_preset_performance_title">عملکرد</string>
+    <string name="onboarding_preset_powersave_summary">اعمال تنظیمات و تنظیم AI برای صرفه‌جویی در باتری و کاهش گرما</string>
+    <string name="onboarding_preset_powersave_title">صرفه‌جویی در انرژی</string>
+    <string name="onboarding_presets">پیش‌تنظیم‌ها</string>
+    <string name="onboarding_see_full_eula">مشاهدهٔ کل EULA</string>
+    <string name="onboarding_select_mode_title">انتخاب حالت</string>
+    <string name="onboarding_setup">راه‌اندازی</string>
+    <string name="onboarding_setup_message">انتخاب کنید کدام تنظیمات اعمال شوند. پس از راه‌اندازی می‌توانید تنظیمات را تغییر دهید.</string>
+    <string name="open_os_dev_settings">باز کردن تنظیمات توسعه‌دهندهٔ Android</string>
+    <string name="overlay_avg_fps" tools:ignore="MissingTranslation">میانگین: %1$s FPS</string>
+    <string name="overlay_battery_temp_x">باتری: %1$s°C</string>
+    <string name="overlay_cpu_load" tools:ignore="MissingTranslation">CPU: %1$s%%</string>
+    <string name="overlay_desc_text">فعال کردن پنجره‌های شناور با آمار لحظه‌ای برای پایش.</string>
+    <string name="overlay_fps_x" translatable="false">FPS: %1$s</string>
+    <string name="overlay_frame_time" tools:ignore="MissingTranslation">%1$s میلی‌ثانیه</string>
+    <string name="overlay_gpu_x_load" tools:ignore="MissingTranslation">GPU: %1$s%%</string>
+    <string name="overlay_hz" tools:ignore="MissingTranslation">%1$s هرتز</string>
+    <string name="overlay_mb" tools:ignore="MissingTranslation">%1$s مگابایت</string>
+    <string name="overlay_mhz" tools:ignore="MissingTranslation">%1$s مگاهرتز</string>
+    <string name="overlay_opacity_main">شفافیت لایهٔ رویی</string>
+    <string name="overlay_power_x">مصرف: %1$s mAh</string>
+    <string name="overlay_ram_x_percent" tools:ignore="MissingTranslation">RAM: %1$s%%</string>
+    <string name="overlay_scale_main">مقیاس لایهٔ رویی</string>
+    <string name="performance">عملکرد</string>
+    <string name="powersave">صرفه‌جویی در انرژی</string>
+    <string name="preload_pro_required">برنامهٔ Preload Pro برای این قابلیت ضروری است.</string>
+    <string name="preload_title">پیش‌بارگذاری خودکار</string>
+    <string name="premium">⭐️ FDE.AI Premium ⭐️</string>
+    <string name="premium_card_overlays_desc">پنجره‌های لایهٔ رویی قابل‌سفارشی‌سازی با آمارهای مختلف از جمله نمایشگر FPS.</string>
+    <string name="premium_card_profiles">نمایه‌های برنامهٔ گسترده</string>
+    <string name="premium_card_profiles_desc">نمایه‌های برنامهٔ قابل‌سفارشی‌سازی با گزینه‌های فراوان.</string>
+    <string name="premium_required_for_profiles">برای پیکربندی نمایه‌های AI هر برنامه، اشتراک پریمیوم لازم است</string>
+    <string name="premium_text">از FDE.AI حمایت کنید و همهٔ قابلیت‌های انحصاری را باز کنید:</string>
+    <string name="premium_thanks">از حمایت شما سپاسگزاریم! این قابلیت‌ها را باز کردید:</string>
+    <string name="profile_ai_mode_desc">انتخاب حالت AI هنگام استفادهٔ برنامه.</string>
+    <string name="profiles_btn">نمایه‌های برنامه</string>
+    <string name="profiles_descr_txt">نمایه‌های سفارشی هنگام اجرای یک برنامه تنظیمات FDE.AI را اعمال می‌کنند و هنگام بسته شدن آن به حالت قبل برمی‌گردانند.</string>
+    <string name="rate_app">امتیاز دادن به FDE.AI</string>
+    <string name="releases">به‌روزرسانی‌ها</string>
+    <string name="reset">بازنشانی</string>
+    <string name="reset_all_fde">بازنشانی تنظیمات FDE.AI</string>
+    <string name="reset_app_list_confirmation_text">فهرست برنامه‌ها بازنشانی شود؟</string>
+    <string name="reset_app_list_confirmation_title">بازنشانی فهرست</string>
+    <string name="reset_art_dialog_text">حافظهٔ پنهان ART پاک و دستگاه راه‌اندازی مجدد شود؟</string>
+    <string name="reset_downscale_onboot">بازنشانی پس از راه‌اندازی مجدد</string>
+    <string name="reset_fde_dialog_text">همهٔ تنظیمات FDE.AI بازنشانی شوند؟</string>
+    <string name="restart_fde_action">راه‌اندازی مجدد FDE.AI</string>
+    <string name="restart_fde_in_progress">در حال راه‌اندازی مجدد FDE.AI</string>
+    <string name="rm_fde_lite">ابتدا نسخهٔ FDE.AI lite را حذف نصب کنید!</string>
+    <string name="root_mode_descr">همهٔ قابلیت‌ها. نیازمند دسترسی root.</string>
+    <string name="ru" translatable="false">Русский</string>
+    <string name="run_now">اجرا</string>
+    <string name="save_log">ذخیرهٔ گزارش</string>
+    <string name="search_no_reset">جستجو</string>
+    <string name="select_all">انتخاب همه</string>
+    <string name="share">اشتراک‌گذاری FDE.AI</string>
+    <string name="share_txt">FDE.AI را امتحان کنید — یک بهینه‌ساز شگفت‌انگیز Android!</string>
+    <string name="shizuku_broken_connection">خطا! اتصال ADB قطع شده است، لطفاً سرویس Shizuku را دوباره راه‌اندازی کنید.</string>
+    <string name="shizuku_install_from_play_store">نصب از Play Store</string>
+    <string name="shizuku_mode_descr">قابلیت‌های کمتر، بدون نیاز به root، Android 7+. نیازمند برنامهٔ Shizuku.</string>
+    <string name="shizuku_open_app">باز کردن برنامهٔ Shizuku</string>
+    <string name="shizuku_setup_instructions_title">دستورالعمل‌های راه‌اندازی</string>
+    <string name="shizuku_setup_step_1">نصب Shizuku</string>
+    <string name="shizuku_setup_step_2">فعال کردن سرویس Shizuku در برنامه</string>
+    <string name="shizuku_setup_step_3">اعطای مجوزها هنگام درخواست</string>
+    <string name="shizuku_setup_step_4">بازگشت به FDE.AI برای ادامهٔ راه‌اندازی</string>
+    <string name="shizuku_setup_success">Shizuku راه‌اندازی شد و آمادهٔ شروع هستید</string>
+    <string name="shizuku_warning_miui_description">کاربران MIUI باید مجوزهای اضافی توسعه‌دهنده را برای کارکرد صحیح Shizuku فعال کنند.</string>
+    <string name="shizuku_warning_miui_title">مجوزهای توسعه‌دهندهٔ MIUI</string>
+    <string name="shizuku_warning_systemless_description_new">حالت غیر root ممکن است اقداماتی انجام دهد که به‌طور دائمی روی سیستم شما تأثیر بگذارند.\n\nاگر بعداً بخواهید این برنامه را حذف نصب کنید، لطفاً ابتدا تنظیمات را از داخل برنامه بازنشانی کنید.</string>
+    <string name="sound_channel_name">اعلان‌های صوتی AI</string>
+    <string name="sound_header">صدا</string>
+    <string name="sound_notifications">اعلان‌های صوتی</string>
+    <string name="soundpack_cj" translatable="false">CJ (GTA SA)</string>
+    <string name="soundpack_dmitry_ru" translatable="false">Dmitry (RU)</string>
+    <string name="soundpack_glados" translatable="false">Portal GLaDOS</string>
+    <string name="soundpack_hev" translatable="false">Half-Life HEV</string>
+    <string name="soundpack_jarvis" translatable="false">Jarvis</string>
+    <string name="soundpack_persona" translatable="false">Persona</string>
+    <string name="soundpack_sveta_ru" translatable="false">Svetlana (RU)</string>
+    <string name="soundpack_tanya_ru" translatable="false">Tatyana (RU)</string>
+    <string name="start_art_dialog_text">بهینه‌سازی حافظهٔ پنهان ART ممکن است زمان‌بر باشد، باعث کندی و گرمای بیش از حد دستگاه شود. ادامه می‌دهید؟</string>
+    <string name="start_awaiting_timeout" tools:ignore="PluralsCandidate">در انتظار %1$d ثانیه برای شروع FDE.AI…</string>
+    <string name="start_toast">در حال شروع FDE.AI…</string>
+    <string name="startup">راه‌اندازی</string>
+    <string name="stop_btn">توقف</string>
+    <string name="tab_debloat">حذف bloatware</string>
+    <string name="tab_manage">مدیریت</string>
+    <string name="telegram" tools:ignore="MissingTranslation">https://t.me/feralab_news_eng</string>
+    <string name="third_party">کتابخانه‌های شخص ثالث</string>
+    <string name="throttling_deactivated">مهار حرارتی غیرفعال شد</string>
+    <string name="throttling_desc_new">این کار عملکرد را بالا نگه می‌دارد، اما ممکن است باعث گرمای بیش از حد و مشکلاتی در شارژ سریع یا دوربین شود.</string>
+    <string name="throttling_fuse_desc">فعال‌سازی خودکار مجدد مهار حرارتی در این دما برای جلوگیری از آسیب.</string>
+    <string name="throttling_fuse_header">فیوز دما</string>
+    <string name="throttling_ignore_charging">نادیده گرفتن شارژ</string>
+    <string name="throttling_ignore_charging_desc">FDE به‌طور پیش‌فرض هنگام شارژ مهار حرارتی را دوباره فعال می‌کند. این گزینه را برای غیرفعال کردن این رفتار علامت بزنید.</string>
+    <string name="throttling_ignore_on_charge">نادیده گرفتن شارژ توسط مهار حرارتی</string>
+    <string name="throttling_system_desc">مهار حرارتی با کاهش فرکانس‌های CPU/GPU از گرمای بیش از حد جلوگیری می‌کند.</string>
+    <string name="tiktok" tools:ignore="MissingTranslation">https://www.tiktok.com/@feralab</string>
+    <string name="tiktok_str" translatable="false">TikTok</string>
+    <string name="tile_available">یک کاشی سریع در نوار وضعیت در دسترس است.</string>
+    <string name="tweaks_disabled">همهٔ تنظیمات غیرفعال هستند</string>
+    <string name="un_fde_magisk">ابتدا ماژول Magisk مربوط به FDE.AI را حذف نصب کنید!</string>
+    <string name="unavailable">در دسترس نیست</string>
+    <string name="update">به‌روزرسانی</string>
+    <string name="update_available">به‌روزرسانی موجود است!</string>
+    <string name="update_download_enqueue_failed">به‌روزرسانی در صف دانلود قرار نگرفت.</string>
+    <string name="update_download_failed">دانلود به‌روزرسانی ناموفق بود.</string>
+    <string name="update_download_failed_with_reason">دانلود به‌روزرسانی ناموفق بود: %1$s</string>
+    <string name="update_download_file_not_found">فایل به‌روزرسانی دانلودشده پیدا نشد.</string>
+    <string name="update_download_no_failure_reason">سیستم دلیلی برای شکست ارائه نکرد.</string>
+    <string name="update_download_reason_cannot_resume">دانلود قابل ادامه نیست.</string>
+    <string name="update_download_reason_code">سیستم کد دلیل دانلود %1$d را گزارش کرد.</string>
+    <string name="update_download_reason_device_not_found">دستگاه ذخیره‌سازی خارجی پیدا نشد.</string>
+    <string name="update_download_reason_file_already_exists">فایل مقصد از قبل وجود دارد.</string>
+    <string name="update_download_reason_file_error">نوشتن فایل دانلودشده ممکن نبود.</string>
+    <string name="update_download_reason_http_data_error">خطای شبکه دانلود را قطع کرد.</string>
+    <string name="update_download_reason_http_status">سرور HTTP %1$d را برگرداند.</string>
+    <string name="update_download_reason_insufficient_space">فضای ذخیره‌سازی کافی برای به‌روزرسانی وجود ندارد.</string>
+    <string name="update_download_reason_paused_unknown">دانلود به دلیلی نامشخص متوقف شده است.</string>
+    <string name="update_download_reason_queued_for_wifi">دانلود در انتظار اتصال Wi‑Fi است.</string>
+    <string name="update_download_reason_too_many_redirects">نشانی دانلود بیش از حد تغییر مسیر داد.</string>
+    <string name="update_download_reason_unhandled_http_code">سرور پاسخی HTTP پشتیبانی‌نشده برگرداند.</string>
+    <string name="update_download_reason_unknown">سیستم خطای دانلود ناشناخته‌ای گزارش کرد.</string>
+    <string name="update_download_reason_waiting_for_network">دانلود در انتظار اتصال شبکه است.</string>
+    <string name="update_download_reason_waiting_to_retry">دانلود در انتظار تلاش دوباره است.</string>
+    <string name="update_download_status_unavailable">وضعیت دانلود در دسترس نیست.</string>
+    <string name="update_storage_permission_required">برای دانلود به‌روزرسانی، دسترسی به حافظه را اجازه دهید و دوباره تلاش کنید.</string>
+    <string name="update_unknown_sources_required">برای FDE.AI، نصب برنامه‌های ناشناس را اجازه دهید و دوباره تلاش کنید.</string>
+    <string name="updating_toast">در حال دانلود به‌روزرسانی…</string>
+    <string name="vibration">یک بار لرزش</string>
+    <string name="vm_cache_tune">تنظیم حافظهٔ پنهان VM</string>
+    <string name="warning_header">هشدار</string>
+    <string name="warning_no">خیر</string>
+    <string name="warning_title">هشدار!</string>
+    <string name="warning_yes">بله</string>
+    <string name="welcome">خوش آمدید</string>
+    <string name="wifi_psave_descr">این ممکن است به حفظ پایداری اتصال Shizuku کمک کند، اما ممکن است مصرف انرژی در حالت بی‌کاری را افزایش دهد.</string>
+    <string name="wifi_psave_header">غیرفعال کردن حالت خواب Wi-Fi</string>
+    <string name="youtube" tools:ignore="MissingTranslation">https://www.youtube.com/@FeraLab</string>
+    <string name="youtube_str" translatable="false">YouTube</string>
+</resources>
